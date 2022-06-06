@@ -7,5 +7,4 @@
 # **2. Notebooks**
 * Logged-in users can create notebooks
 * Logged-in users can view notebooks
-* Logged-in users can edit notebooks
 * Logged-in users can delete notebooks
