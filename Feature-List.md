@@ -9,8 +9,3 @@
 * Logged-in users can view notebooks
 * Logged-in users can edit notebooks
 * Logged-in users can delete notebooks
-
-# **3. Tags**
-* Logged-in users can add tags to notes
-* Logged-in users can edit tags to notes
-* Logged-in users can delete tags to notes
